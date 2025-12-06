@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Fix favicon 404 error -->
+    <link rel="icon" href="data:,">
+
+    <link rel="stylesheet" href="style.css" />
+    <title>Dictionary App - JavaScript Project</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Dictionary App</h1>
+        </nav>
+    </header>
+
+    <main>
+        <!-- No onsubmit: using JS eventListener -->
+        <form>
+            <input type="text" id="word-input" placeholder="Enter a word" required />
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="result"></div>
+    </main>
+
+    <footer>
+        <p>&copy; @SanikaPandhare-pj5bw</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
